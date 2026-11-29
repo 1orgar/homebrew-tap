@@ -1,6 +1,6 @@
 cask "amr" do
   version "3.0.0"
-  sha256 "41f98c6821261890adaf35ad6ea92980fd90d24b2f30961bcf005ec02c7d6d9d"
+  sha256 "ff0ac88ec9df09ed89646f036762ca1a6c12425d06a8c3d3f6e9ec59b1b3f973"
 
   url "https://github.com/1orgar/amr/releases/download/v#{version}/AppleMusicRemoteMac-Universal.dmg"
   name "Apple Music Remote"
