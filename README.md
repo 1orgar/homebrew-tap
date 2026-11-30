@@ -1,6 +1,8 @@
-# Homebrew Tap for Apple Music Remote (AMR)
+# Homebrew Tap for AMR — Audio & Music Remote
 
-Official [Homebrew](https://brew.sh) Cask tap for **[Apple Music Remote (AMR)](https://github.com/1orgar/amr)** — native pure-Swift macOS CoreAudio server, 64-bit Studio DSP (`7EC DSD256 DoP` & `768 kHz LNS15 NOS`), iPhone-mic Room `Auto-PEQ`, and `#000000` OLED remote for Apple Music.
+> *Your Mac’s music and audio, controlled from anywhere.*
+
+Official [Homebrew](https://brew.sh) Cask tap for **[AMR — Audio & Music Remote](https://github.com/1orgar/amr)** — native pure-Swift macOS CoreAudio server, 64-bit Studio DSP (`7EC DSD256 DoP` & `768 kHz LNS15 NOS`), iPhone-mic Room `Auto-PEQ`, and `#000000` OLED remote for Apple Music.
 
 - **Website & Interactive Signal Lab:** [https://amraudio.app](https://amraudio.app)
 - **Source Repository:** [https://github.com/1orgar/amr](https://github.com/1orgar/amr)
