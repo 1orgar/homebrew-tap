@@ -1,6 +1,6 @@
 cask "amr" do
   version "3.0.0"
-  sha256 "73992812847d5c2e18cd7eb65b6a6049435a365b0f8dc224c85fe5ed76b9eecd"
+  sha256 "c24e77233f58da922c8340029b13d967a184c5e82e510f174c9689c3eb871e6d"
 
   url "https://github.com/1orgar/amr/releases/download/v#{version}/AMR-Universal.dmg"
   name "AMR — Audio & Music Remote"
@@ -21,8 +21,8 @@ cask "amr" do
   uninstall quit: "org.ksholokhov.amr.mac"
 
   zap trash: [
-    "~/Library/Application Support/AppleMusicRemoteMac",
-    "~/Library/Caches/com.kirill.AppleMusicRemoteMac",
+    "~/Library/Application Support/AMR",
+    "~/Library/Logs/AMR",
     "~/Library/Caches/org.ksholokhov.amr.mac",
     "~/Library/Preferences/org.ksholokhov.amr.mac.plist",
   ]
