@@ -32,9 +32,10 @@ jobs:
           fi
 
           CUR_VER="$(sed -n 's/^  version "\(.*\)"/\1/p' Casks/amr.rb)"
-          echo "Current cask: $CUR_VER | Latest release: $VER ($SHA)"
+          CUR_SHA="$(sed -n 's/^  sha256 "\(.*\)"/\1/p' Casks/amr.rb)"
+          echo "Current cask: $CUR_VER ($CUR_SHA) | Latest release: $VER ($SHA)"
 
-          if [[ "$CUR_VER" == "$VER" ]]; then
+          if [[ "$CUR_VER" == "$VER" && "$CUR_SHA" == "$SHA" ]]; then
             echo "Already up to date."
             exit 0
           fi
