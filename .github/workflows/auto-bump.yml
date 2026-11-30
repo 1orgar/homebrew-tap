@@ -23,7 +23,7 @@ jobs:
           REL_JSON="$(curl -fsSL -H "Authorization: Bearer ${GH_TOKEN}" https://api.github.com/repos/1orgar/amr/releases/latest)"
           TAG="$(printf '%s' "$REL_JSON" | python3 -c 'import sys,json; print(json.load(sys.stdin)["tag_name"])')"
           VER="${TAG#v}"
-          SHA_LINE="$(curl -fsSL "https://github.com/1orgar/amr/releases/download/${TAG}/AMR-Universal.dmg.sha256" || curl -fsSL "https://github.com/1orgar/amr/releases/download/${TAG}/AppleMusicRemoteMac-Universal.dmg.sha256")"
+          SHA_LINE="$(curl -fsSL "https://github.com/1orgar/amr/releases/download/${TAG}/AMR-Universal.dmg.sha256")"
           SHA="$(printf '%s' "$SHA_LINE" | awk '{print $1}')"
 
           if [[ ! "$SHA" =~ ^[0-9a-f]{64}$ ]]; then
