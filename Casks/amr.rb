@@ -1,9 +1,10 @@
 cask "amr" do
   version "3.0.0"
-  sha256 "2f0113a292ecf30a6b34b7a5daf3ff38989c6f6a6c0eb3ee503eff01b67b22e7"
+  sha256 "73992812847d5c2e18cd7eb65b6a6049435a365b0f8dc224c85fe5ed76b9eecd"
 
-  url "https://github.com/1orgar/amr/releases/download/v#{version}/AppleMusicRemoteMac-Universal.dmg"
+  url "https://github.com/1orgar/amr/releases/download/v#{version}/AMR-Universal.dmg"
   name "AMR — Audio & Music Remote"
+  name "Audio & Music Remote"
   name "AMR"
   desc "Bit-perfect audio server, 64-bit DSP, and OLED remote for Apple Music"
   homepage "https://amraudio.app/"
@@ -15,7 +16,7 @@ cask "amr" do
 
   depends_on macos: :sonoma
 
-  app "AppleMusicRemoteMac.app"
+  app "Audio & Music Remote.app"
 
   uninstall quit: "org.ksholokhov.amr.mac"
 
