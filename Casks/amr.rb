@@ -22,8 +22,8 @@ cask "amr" do
 
   zap trash: [
     "~/Library/Application Support/AMR",
-    "~/Library/Logs/AMR",
     "~/Library/Caches/org.ksholokhov.amr.mac",
+    "~/Library/Logs/AMR",
     "~/Library/Preferences/org.ksholokhov.amr.mac.plist",
   ]
 end
