@@ -1,6 +1,6 @@
 cask "amr" do
-  version "3.1.1"
-  sha256 "ee0f36d3dd521e04a75e540bb11a90f82b908fef47c2adf55b19ddb28764f87d"
+  version "3.1.2"
+  sha256 "90e16d99a5808680ff9166e69847918b147c87a63e2ee449e087d8f4f7417ab1"
 
   url "https://github.com/1orgar/amr/releases/download/v#{version}/AMR-Universal.dmg"
   name "AMR — Audio & Music Remote"
